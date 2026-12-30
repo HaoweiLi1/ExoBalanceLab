@@ -1,0 +1,15 @@
+profile,lean_rad,mode,recovered_3s,recovered_6s,min_height_fraction_3s,min_height_fraction_6s,first_contact_violation_s
+OF,0.04,none,True,True,0.99963,0.99963,
+OF,0.04,gc,True,True,1.0,1.0,
+OF,0.06,none,False,False,0.13227,0.13227,1.636
+OF,0.06,gc,True,True,0.9999,0.9999,
+OF,0.08,none,False,False,0.13636,0.13636,1.2845
+OF,0.08,gc,True,True,0.99947,0.99947,
+OF,0.1,none,False,False,0.12892,0.12892,1.4695
+OF,0.1,gc,False,False,0.18599,0.1289,0.11
+YF,0.08,none,False,False,0.14883,0.14285,1.963
+YF,0.08,gc,True,True,0.99912,0.99912,
+YM,0.08,none,True,True,0.99903,0.99903,
+YM,0.08,gc,True,True,0.99877,0.99877,
+OM,0.08,none,False,False,0.17316,0.17316,1.5655
+OM,0.08,gc,True,True,0.99884,0.99884,

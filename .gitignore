@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+.conda*/
+*.egg-info/
+build/
+dist/
+logs/
+external/
+.DS_Store
+MUJOCO_LOG.TXT
+results/
+.vscode/

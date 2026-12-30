@@ -1,0 +1,18 @@
+# The only environment file: conda env create -f install/environment.yml
+# MATLAB Engine, machine variables and upstream sources: docs/CONTROLLERS.md
+name: exobalancelab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.17
+  - pip
+  - pip:
+      - mujoco==3.3.7
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - matplotlib==3.10.3
+      - PyYAML==6.0.2
+      - imageio==2.37.0
+      - imageio-ffmpeg==0.6.0
+      - pillow==11.2.1
+      - h5py==3.14.0

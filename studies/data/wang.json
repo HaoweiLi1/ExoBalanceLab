@@ -1,0 +1,114 @@
+{
+  "held_out": {
+    "params": {
+      "position_x": -0.2927070832524689,
+      "position_z": -1.1872534180625376,
+      "position_pitch": -2.3050191065650423,
+      "position_hip": -2.5736040541920677,
+      "position_knee": 0.17273671859102777,
+      "position_ankle": 0.42942497191175283,
+      "velocity_x": 2.9598347101314473,
+      "velocity_z": -1.1984608635788978,
+      "velocity_pitch": -1.1322305965691475,
+      "velocity_hip": -0.24867377356440556,
+      "velocity_knee": -1.203485144954183,
+      "velocity_ankle": -2.010801534363447,
+      "torque_knee": 1.349292031850789,
+      "torque_ankle": 1.638821990129122,
+      "delay_s": 0.16733248852022586,
+      "log10_stiffness_hip": 1.182308160347131,
+      "log10_stiffness_knee": 2.542532097986994,
+      "log10_stiffness_ankle": 3.0,
+      "log10_damping_hip": -0.20508815017207732,
+      "log10_damping_knee": 1.6384651390371878,
+      "log10_damping_ankle": 0.35518943961219995
+    },
+    "joint_impedance": [
+      15.216268,
+      348.76436,
+      1000.0,
+      0.623608,
+      43.497584,
+      2.265632
+    ],
+    "delay_s": 0.17
+  },
+  "scaled": [
+    {
+      "group": "scaled",
+      "fold": 3,
+      "params": {
+        "ankle_from_ankle": 1.2148672035954493,
+        "ankle_from_hip": 0.21670200268389797,
+        "ankle_from_ankle_rate": 1.507317692681851,
+        "ankle_from_hip_rate": 1.1927790123638122,
+        "hip_from_ankle": 0.7086077514359078,
+        "hip_from_hip": 1.1528944676044601,
+        "hip_from_ankle_rate": 1.7085145534110464,
+        "hip_from_hip_rate": 0.4259984909191378,
+        "log10_stiffness_hip": 1.0,
+        "log10_stiffness_knee": 2.499127412638998,
+        "log10_damping_hip": 1.1294987080505199,
+        "log10_damping_knee": 1.7,
+        "log10_damping_ankle": 1.5601548493924684
+      }
+    },
+    {
+      "group": "scaled",
+      "fold": 4,
+      "params": {
+        "ankle_from_ankle": 1.8736970998074756,
+        "ankle_from_hip": 0.8210652873570534,
+        "ankle_from_ankle_rate": 1.1961347141592285,
+        "ankle_from_hip_rate": 1.4075274582955348,
+        "hip_from_ankle": 0.40847911067667897,
+        "hip_from_hip": 1.1143961913950093,
+        "hip_from_ankle_rate": 1.3166752060378901,
+        "hip_from_hip_rate": 0.5123815753032888,
+        "log10_stiffness_hip": 1.2421786885914814,
+        "log10_stiffness_knee": 2.454408695622966,
+        "log10_damping_hip": 1.105530725321053,
+        "log10_damping_knee": 1.7,
+        "log10_damping_ankle": 1.4844459759605713
+      }
+    },
+    {
+      "group": "scaled",
+      "fold": 5,
+      "params": {
+        "ankle_from_ankle": 0.72292228554978,
+        "ankle_from_hip": 0.5284279341456832,
+        "ankle_from_ankle_rate": 1.0043892877596934,
+        "ankle_from_hip_rate": 0.5666721440528958,
+        "hip_from_ankle": 0.24357250977770747,
+        "hip_from_hip": 1.32677712055774,
+        "hip_from_ankle_rate": 1.7364420821605069,
+        "hip_from_hip_rate": 0.6968654757971826,
+        "log10_stiffness_hip": 1.1485331988966112,
+        "log10_stiffness_knee": 2.5525112451973953,
+        "log10_damping_hip": 1.0924248942071182,
+        "log10_damping_knee": 1.7,
+        "log10_damping_ankle": 1.3547685053796097
+      }
+    },
+    {
+      "group": "scaled",
+      "fold": 6,
+      "params": {
+        "ankle_from_ankle": 1.1470565628367737,
+        "ankle_from_hip": 0.4902301407304884,
+        "ankle_from_ankle_rate": 1.0634927758803523,
+        "ankle_from_hip_rate": 0.7502857568478265,
+        "hip_from_ankle": 0.5990075587849764,
+        "hip_from_hip": 0.9827653942077615,
+        "hip_from_ankle_rate": 1.866060815206668,
+        "hip_from_hip_rate": 0.8719785672972655,
+        "log10_stiffness_hip": 1.5529791555352976,
+        "log10_stiffness_knee": 2.4813312180766713,
+        "log10_damping_hip": 0.9086921945693086,
+        "log10_damping_knee": 1.7,
+        "log10_damping_ankle": 1.7
+      }
+    }
+  ]
+}
